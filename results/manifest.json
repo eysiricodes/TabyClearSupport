@@ -1,0 +1,11 @@
+{
+  "project": "Taby Clear Support",
+  "created": "2026-12-14",
+  "rows": 36,
+  "categories": 12,
+  "status": "Seed prepared. Adaption transformation has not run.",
+  "source": "Original synthetic scenarios authored for this challenge with AI assistance. No customer data.",
+  "license": "CC0 1.0 for the synthetic dataset",
+  "seed_sha256": "a0f6354798526d5753ea323e2127b2bf3b1a8d7a710ab67762426410b51efb23",
+  "scope": "Support response clarity. No medical advice, clinical outcomes, deployment or model training claims."
+}

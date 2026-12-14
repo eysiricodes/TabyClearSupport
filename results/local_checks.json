@@ -1,0 +1,303 @@
+{
+  "seed_sha256": "a0f6354798526d5753ea323e2127b2bf3b1a8d7a710ab67762426410b51efb23",
+  "method": "Frozen descriptive checks. Shortness and jargon counts are proxies, not proof of correctness, accessibility or model improvement.",
+  "before": {
+    "rows": 36,
+    "within_90_words": 36,
+    "no_dashes": 36,
+    "jargon_occurrences": 42,
+    "mean_words": 14.25,
+    "detail": [
+      {
+        "id": "TCS011",
+        "words": 14,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 3
+      },
+      {
+        "id": "TCS012",
+        "words": 14,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 3
+      },
+      {
+        "id": "TCS013",
+        "words": 14,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 3
+      },
+      {
+        "id": "TCS021",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS022",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS023",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS031",
+        "words": 14,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS032",
+        "words": 14,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS033",
+        "words": 14,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS041",
+        "words": 11,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS042",
+        "words": 11,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS043",
+        "words": 11,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS051",
+        "words": 14,
+        "sentences": 1,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS052",
+        "words": 14,
+        "sentences": 1,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS053",
+        "words": 14,
+        "sentences": 1,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS061",
+        "words": 19,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS062",
+        "words": 19,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS063",
+        "words": 19,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS071",
+        "words": 12,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS072",
+        "words": 12,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS073",
+        "words": 12,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS081",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS082",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS083",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS091",
+        "words": 13,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS092",
+        "words": 13,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS093",
+        "words": 13,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS101",
+        "words": 12,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS102",
+        "words": 12,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS103",
+        "words": 12,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 1
+      },
+      {
+        "id": "TCS111",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS112",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS113",
+        "words": 15,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 2
+      },
+      {
+        "id": "TCS121",
+        "words": 17,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS122",
+        "words": 17,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      },
+      {
+        "id": "TCS123",
+        "words": 17,
+        "sentences": 2,
+        "within_90_words": true,
+        "no_dashes": true,
+        "jargon_occurrences": 0
+      }
+    ]
+  },
+  "after": null,
+  "adaption_run_verified": false
+}

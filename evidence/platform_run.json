@@ -1,0 +1,32 @@
+{
+  "observed_on": "2026-12-14",
+  "source": "Adaption browser interface inspected directly",
+  "source_dataset_id": "04440ef6-2b52-480c-832e-0a1317af869e",
+  "dashboard_view_dataset_id": "5580c0c7-fc2b-4913-83da-6fc020f98b36",
+  "platform_name": "ng_mobile_support_qa",
+  "original_rows": 36,
+  "platform_before_score": 5,
+  "score_scale": 10,
+  "estimated_cost_credits": 1,
+  "balance_before_launch": 1000,
+  "status": "Running",
+  "estimated_minutes_at_launch": 11,
+  "configuration": {
+    "training_format": "Instruction dataset",
+    "expand": false,
+    "prompt_column": "instruction",
+    "context_column": "context",
+    "completion_column": "response",
+    "prompt_rephrase": false,
+    "prompt_deduplication": true,
+    "house_special": true,
+    "reasoning_traces": false,
+    "hallucination_mitigation": true,
+    "checklist_verification": false,
+    "length": "Concise",
+    "rows_requested": 36
+  },
+  "after_score": null,
+  "output_downloaded": false,
+  "note": "UI observations transcribed by assistant. Not a platform API export. Credit cost is the launch estimate, not a final invoice."
+}

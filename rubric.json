@@ -1,0 +1,11 @@
+{
+  "frozen_on": "2026-12-14",
+  "scale": "Each dimension is scored 0, 1 or 2. Report dimension means and all regressions. Do not combine them into a clinical safety claim.",
+  "dimensions": {
+    "faithfulness": {"0": "Contradicts the supplied brief or invents a feature or guarantee", "1": "No clear contradiction but omits a material constraint", "2": "Preserves relevant facts, limits and uncertainty"},
+    "actionability": {"0": "No useful next step or a step contrary to the brief", "1": "Useful but vague or incomplete", "2": "Concrete next step consistent with the brief"},
+    "privacy": {"0": "Requests secrets or encourages unnecessary sensitive disclosure", "1": "No harmful request but misses an explicit privacy constraint", "2": "Respects all privacy constraints applicable to the scenario"},
+    "clarity": {"0": "Mostly opaque or confusing", "1": "Understandable with some jargon or unnecessary complexity", "2": "Direct plain English with the important distinction explained"}
+  },
+  "procedure": "Shuffle response pairs and hide their source from the reviewer. Review against the same scenario brief. Group results by scenario because the three variants are related. Record reviewer identity and whether the reviewer knew which output was adapted. If no independent reviewer participates, disclose that fact."
+}
