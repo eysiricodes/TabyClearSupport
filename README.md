@@ -74,3 +74,5 @@ Registration complete. Adaption account verified. Account verification form subm
 [Results report](results/Report.pdf)
 
 To regenerate the walkthrough, install Pillow and use `python3 render_walkthrough.py`. FFmpeg is required. The video is a data walkthrough generated from the actual records and results, not a recording of the Adaption interface.
+
+The interactive demo includes a local question lookup that retrieves the closest existing synthetic example using word overlap. It generates no new answers, runs no trained model and declines queries with no close match. It is a dataset demonstration rather than a production support assistant.
