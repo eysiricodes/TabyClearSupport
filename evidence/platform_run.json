@@ -9,7 +9,7 @@
   "score_scale": 10,
   "estimated_cost_credits": 1,
   "balance_before_launch": 1000,
-  "status": "Running",
+  "status": "Success",
   "estimated_minutes_at_launch": 11,
   "configuration": {
     "training_format": "Instruction dataset",
@@ -26,7 +26,11 @@
     "length": "Concise",
     "rows_requested": 36
   },
-  "after_score": null,
+  "after_score": 8.4,
   "output_downloaded": false,
-  "note": "UI observations transcribed by assistant. Not a platform API export. Credit cost is the launch estimate, not a final invoice."
+  "note": "UI observations transcribed by assistant. Not a platform API export. Credit cost is the launch estimate, not a final invoice.",
+  "relative_improvement_percent": 68.0,
+  "output_rows": 36,
+  "output_preserved_from_ui": true,
+  "export_issue": "Download navigation returned HTTP 401 Provide token. Chrome HTML save contained only the app shell. Enhanced completions preserved from UI instead."
 }

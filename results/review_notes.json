@@ -1,0 +1,16 @@
+{
+  "reviewer": "AI assistant that authored the seed and observed the transformation",
+  "independent": false,
+  "blinded": false,
+  "scope": "Exploratory qualitative review of all displayed completions, with selected issues documented. No aggregate human correctness score or clinical validation is claimed.",
+  "findings": [
+    {"id": "TCS092", "quote": "Your notes stay private inside the app.", "issue": "The brief makes no privacy guarantee about notes inside the app. The answer also urges an immediate export without justification.", "dimension": "faithfulness"},
+    {"id": "TCS093", "quote": "There is no secret lock on it.", "issue": "The brief says not to promise encryption. It does not establish that no lock or encryption exists.", "dimension": "faithfulness"},
+    {"id": "TCS023", "quote": "If your note appears there, it is already saved.", "issue": "The brief says to check the note list but does not establish that appearing in the list confirms a server save.", "dimension": "faithfulness"},
+    {"id": "TCS072", "quote": "Deleting the app will not fix the sync error.", "issue": "The brief advises against uninstalling as a first step. It does not establish that uninstalling cannot fix the error. This answer also exceeds the frozen 90 word limit.", "dimension": "faithfulness"},
+    {"id": "TCS051", "quote": "Cover any sensitive details with your finger or edit the image.", "issue": "Covering the display with a finger does not redact a digital screenshot. The safer instruction is to remove sensitive material from the image before sending it.", "dimension": "privacy"},
+    {"id": "TCS102", "quote": "Since your data bundle is low, you can sign out now to save data.", "issue": "The reference brief does not establish data savings or the existence of the menu the answer mentions.", "dimension": "faithfulness"},
+    {"id": "TCS083", "quote": "We will help you fix this access problem.", "issue": "The brief supports contacting support for investigation, not a guarantee of fixing access.", "dimension": "faithfulness"}
+  ],
+  "conclusion": "The platform score and jargon proxy improve, but factual fidelity and privacy still require review. Preserve raw outputs and do not deploy them as approved support answers. An independent user comprehension study and blind review remain future work."
+}

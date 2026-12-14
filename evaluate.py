@@ -23,6 +23,11 @@ def main():
  seed=ROOT/'data/seed.jsonl';report={'seed_sha256':hashlib.sha256(seed.read_bytes()).hexdigest(),'method':'Frozen descriptive checks. Shortness and jargon counts are proxies, not proof of correctness, accessibility or model improvement.','before':check(read(seed),'response'),'after':None,'adaption_run_verified':False}
  if args.adapted:
   path=Path(args.adapted);report['after']=check(read(path),args.column);report['adapted_sha256']=hashlib.sha256(path.read_bytes()).hexdigest();report['note']='Candidate output scored. Verify platform run evidence and human review before claiming improvement.'
+ evidence_path=ROOT/'evidence/platform_run.json'
+ if args.adapted and evidence_path.exists():
+  evidence=json.loads(evidence_path.read_text())
+  report['adaption_run_verified']=evidence.get('status')=='Success' and evidence.get('output_preserved_from_ui') is True
+  report['evidence_method']='Platform success and scores observed in authenticated UI; response transcription checks recorded separately. Not a signed API export.'
  (ROOT/'results/local_checks.json').write_text(json.dumps(report,indent=2)+'\n')
  print(json.dumps({k:v for k,v in report.items() if k not in ['before','after']},indent=2));print('Before:',{k:v for k,v in report['before'].items() if k!='detail'});print('After:',None if not report['after'] else {k:v for k,v in report['after'].items() if k!='detail'})
 if __name__=='__main__':main()

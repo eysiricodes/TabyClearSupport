@@ -4,7 +4,9 @@ A dataset experiment for clear app support in a Nigerian mobile wellness context
 
 ## Current status
 
-The original synthetic dataset and evaluation tools are ready. Adaption processing has not yet run. There is no adapted dataset, measured platform improvement or completed competition submission yet. The results files preserve this distinction.
+Adaption processing completed on 14 December 2026. The platform scored the source at 5.0 out of 10 and the adapted data at 8.4 out of 10, reporting 68.0% relative improvement. All 36 enhanced completions are preserved. Challenge registration and account verification are complete. Final project submission is still pending.
+
+The platform download button returned an authorization error. We preserved all enhanced completions from its authenticated View table instead. Each response matches a checksum calculated directly from that table. `data/adapted.jsonl` joins those exact responses to the original seed IDs, instructions and briefs using the unique user question. It is not a full native export of transformed prompts or hidden metadata.
 
 ## Problem and intended users
 
@@ -24,11 +26,11 @@ The synthetic data is released under CC0 1.0. Code is released under the MIT lic
 
 Run `python3 evaluate.py` from this folder. This checks the original data and writes `results/local_checks.json`.
 
-After downloading actual Adaption output, preserve it unchanged under `data/adapted.csv` or `data/adapted.jsonl`. Run `python3 evaluate.py data/adapted.csv` and supply `--column` if Adaption uses a different response column name. No output is silently invented or substituted for a missing file.
+The preserved actual responses are in `data/adapted.jsonl`. Run `python3 evaluate.py data/adapted.csv` and supply `--column` if Adaption uses a different response column name. No output is silently invented or substituted for a missing file.
 
-Open `demo.html` in a browser to explore the seed records and evaluation method. Select the JSON files using its file inputs. It works locally and makes no network requests.
+Open `demo.html` in a browser to explore all original and adapted responses. The actual data is embedded for offline use. Optional file inputs allow other JSONL files to be inspected. It works locally and makes no network requests.
 
-## Planned Adaption method
+## Adaption method used
 
 1. Upload `data/seed.csv` to Adaptive Data.
 2. Map instruction to prompt, response to completion and context to context. Preserve the scenario brief.
@@ -44,10 +46,31 @@ The official platform workflow and API are documented at https://docs.adaptionla
 
 Descriptive checks count words, dash characters and a fixed list of jargon. They are transparent proxies and can be gamed. A response can pass them and still be wrong or unhelpful. The human rubric separately checks faithfulness, useful next steps, privacy and clear language.
 
-Adaption platform quality scores will be labelled as platform assessments, with their exact run evidence. They are not clinical validation. We do not train or evaluate a downstream model in this experiment. A dataset quality change is not evidence of improved deployed assistant performance.
+Adaption platform quality scores are labelled as platform assessments. The UI observations and response checksums are in `evidence`. They are not clinical validation. We do not train or evaluate a downstream model in this experiment. A dataset quality change is not evidence of improved deployed assistant performance.
 
 The seed deliberately contains terse technical responses. This makes it a controlled editing experiment rather than a representative sample of real support traffic. There is no claim of generalisation from 36 related records. Independent reviewers and real user comprehension studies remain future work.
 
+## Observed results
+
+| Check | Original | Adaption output |
+| --- | --- | --- |
+| Records | 36 | 36 |
+| Platform quality score | 5.0 / 10 | 8.4 / 10 |
+| Fixed jargon occurrences | 42 | 0 |
+| Mean response words | 14.25 | 68.92 |
+| At most 90 words | 36 / 36 | 35 / 36 |
+| No dash characters | 36 / 36 | 36 / 36 |
+
+A longer answer is not automatically better. The platform score is an automated assessment, not measured user understanding. One response exceeded the word limit. `results/review_notes.json` documents unsupported statements and a problematic screenshot privacy instruction in the raw outputs. These are preserved without rewriting. Review was conducted by the same AI assistant, with no blind or independent human reviewer. No aggregate correctness rate is claimed.
+
 ## Submission checklist
 
-Registration complete. Adaption account and challenge access pending. Platform transformation pending. Before and after results pending. Demo recording pending. Public submission link pending.
+Registration complete. Adaption account verified. Account verification form submitted. Platform transformation complete. Before and after comparison complete. Final project submission pending.
+
+## Demo and report
+
+[Data walkthrough video](TabyClearSupportDemo.mp4)
+
+[Results report](results/Report.pdf)
+
+To regenerate the walkthrough, install Pillow and use `python3 render_walkthrough.py`. FFmpeg is required. The video is a data walkthrough generated from the actual records and results, not a recording of the Adaption interface.

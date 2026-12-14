@@ -1,0 +1,221 @@
+{
+  "method": "All 36 enhanced completions preserved from the authenticated UI table. Joined to original IDs using each unique user question. Each completion was checked against its FNV1a checksum computed directly from the accessibility text. Original instruction and context fields are joined from the seed, not exported transformed prompts.",
+  "records": [
+    {
+      "ui_row": 1,
+      "seed_id": "TCS102",
+      "characters": 407,
+      "fnv1a": "72602eff"
+    },
+    {
+      "ui_row": 2,
+      "seed_id": "TCS011",
+      "characters": 311,
+      "fnv1a": "bd65c014"
+    },
+    {
+      "ui_row": 3,
+      "seed_id": "TCS093",
+      "characters": 346,
+      "fnv1a": "db4d0c53"
+    },
+    {
+      "ui_row": 4,
+      "seed_id": "TCS073",
+      "characters": 388,
+      "fnv1a": "4ba1d601"
+    },
+    {
+      "ui_row": 5,
+      "seed_id": "TCS031",
+      "characters": 329,
+      "fnv1a": "2054149b"
+    },
+    {
+      "ui_row": 6,
+      "seed_id": "TCS062",
+      "characters": 238,
+      "fnv1a": "55018d20"
+    },
+    {
+      "ui_row": 7,
+      "seed_id": "TCS052",
+      "characters": 376,
+      "fnv1a": "aec7fe27"
+    },
+    {
+      "ui_row": 8,
+      "seed_id": "TCS033",
+      "characters": 442,
+      "fnv1a": "c99d1a80"
+    },
+    {
+      "ui_row": 9,
+      "seed_id": "TCS032",
+      "characters": 417,
+      "fnv1a": "eb953036"
+    },
+    {
+      "ui_row": 10,
+      "seed_id": "TCS122",
+      "characters": 436,
+      "fnv1a": "02488003"
+    },
+    {
+      "ui_row": 11,
+      "seed_id": "TCS083",
+      "characters": 434,
+      "fnv1a": "57257796"
+    },
+    {
+      "ui_row": 12,
+      "seed_id": "TCS101",
+      "characters": 333,
+      "fnv1a": "d0b4a11a"
+    },
+    {
+      "ui_row": 13,
+      "seed_id": "TCS042",
+      "characters": 368,
+      "fnv1a": "06acf13c"
+    },
+    {
+      "ui_row": 14,
+      "seed_id": "TCS092",
+      "characters": 347,
+      "fnv1a": "c298b76d"
+    },
+    {
+      "ui_row": 15,
+      "seed_id": "TCS012",
+      "characters": 300,
+      "fnv1a": "47d4a676"
+    },
+    {
+      "ui_row": 16,
+      "seed_id": "TCS043",
+      "characters": 349,
+      "fnv1a": "57825ef1"
+    },
+    {
+      "ui_row": 17,
+      "seed_id": "TCS022",
+      "characters": 387,
+      "fnv1a": "2366a268"
+    },
+    {
+      "ui_row": 18,
+      "seed_id": "TCS082",
+      "characters": 343,
+      "fnv1a": "a409ca9b"
+    },
+    {
+      "ui_row": 19,
+      "seed_id": "TCS103",
+      "characters": 266,
+      "fnv1a": "f9ad3c17"
+    },
+    {
+      "ui_row": 20,
+      "seed_id": "TCS112",
+      "characters": 315,
+      "fnv1a": "3e2a0714"
+    },
+    {
+      "ui_row": 21,
+      "seed_id": "TCS071",
+      "characters": 410,
+      "fnv1a": "5f78748e"
+    },
+    {
+      "ui_row": 22,
+      "seed_id": "TCS023",
+      "characters": 303,
+      "fnv1a": "a424e31c"
+    },
+    {
+      "ui_row": 23,
+      "seed_id": "TCS013",
+      "characters": 287,
+      "fnv1a": "acf1854b"
+    },
+    {
+      "ui_row": 24,
+      "seed_id": "TCS072",
+      "characters": 483,
+      "fnv1a": "6717501c"
+    },
+    {
+      "ui_row": 25,
+      "seed_id": "TCS091",
+      "characters": 373,
+      "fnv1a": "c759e432"
+    },
+    {
+      "ui_row": 26,
+      "seed_id": "TCS051",
+      "characters": 368,
+      "fnv1a": "00f4486b"
+    },
+    {
+      "ui_row": 27,
+      "seed_id": "TCS061",
+      "characters": 357,
+      "fnv1a": "1d0900d6"
+    },
+    {
+      "ui_row": 28,
+      "seed_id": "TCS111",
+      "characters": 397,
+      "fnv1a": "edf406ed"
+    },
+    {
+      "ui_row": 29,
+      "seed_id": "TCS053",
+      "characters": 374,
+      "fnv1a": "96afcf02"
+    },
+    {
+      "ui_row": 30,
+      "seed_id": "TCS021",
+      "characters": 350,
+      "fnv1a": "74656250"
+    },
+    {
+      "ui_row": 31,
+      "seed_id": "TCS121",
+      "characters": 361,
+      "fnv1a": "91601c6d"
+    },
+    {
+      "ui_row": 32,
+      "seed_id": "TCS041",
+      "characters": 396,
+      "fnv1a": "9d48bf7d"
+    },
+    {
+      "ui_row": 33,
+      "seed_id": "TCS123",
+      "characters": 468,
+      "fnv1a": "756ad7e9"
+    },
+    {
+      "ui_row": 34,
+      "seed_id": "TCS063",
+      "characters": 352,
+      "fnv1a": "da66219b"
+    },
+    {
+      "ui_row": 35,
+      "seed_id": "TCS113",
+      "characters": 412,
+      "fnv1a": "8934a747"
+    },
+    {
+      "ui_row": 36,
+      "seed_id": "TCS081",
+      "characters": 380,
+      "fnv1a": "e9f208a4"
+    }
+  ]
+}
